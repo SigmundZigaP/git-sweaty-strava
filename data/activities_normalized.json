@@ -6322,5 +6322,18 @@
     "start_date_local": "2026-12-06T13:39:54Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-07",
+    "distance": 30270.1,
+    "elevation_gain": 402.0,
+    "id": "21263477864",
+    "moving_time": 3915.0,
+    "name": "ROUVY - Santa Maria del Calmi to Sa Pobla | Mallorca",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-07T17:56:43Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
