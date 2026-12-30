@@ -6413,5 +6413,18 @@
     "start_date_local": "2026-12-26T15:56:14Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-30",
+    "distance": 24723.4,
+    "elevation_gain": 241.0,
+    "id": "21525340519",
+    "moving_time": 3703.0,
+    "name": "ROUVY - Tempo Calorie Crusher",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-30T18:16:44Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
